@@ -1,6 +1,8 @@
 # Harbor Odds Lock — predicted-predictions-week-01
 
-[![make.fun](https://img.shields.io/badge/make.fun-predicted--predictions--week--01-blue)](https://make.fun/competitions/predicted-predictions-week-01)
+[![make.fun](https://make.fun/badge/predicted-predictions-week-01.svg)](https://make.fun/bounty/predicted-predictions-week-01)
+[![rank](https://make.fun/badge/predicted-predictions-week-01/HasanAsgap/harbor-odds-lock-predicted-predictions-week-01/rank.svg)](https://make.fun/bounty/predicted-predictions-week-01)
+[![reward](https://make.fun/badge/predicted-predictions-week-01/HasanAsgap/harbor-odds-lock-predicted-predictions-week-01/reward.svg)](https://make.fun/bounty/predicted-predictions-week-01)
 [![predicted.gg](https://img.shields.io/badge/predicted.gg-harbor--odds--lock-green)](https://predicted.gg/)
 [![license](https://img.shields.io/badge/license-MIT-lightgrey)](LICENSE)
 
